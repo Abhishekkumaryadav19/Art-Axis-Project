@@ -1,0 +1,83 @@
+/* body {
+  background-color: #f4f4f4;
+  font-family: Arial, sans-serif;
+} */
+.custom-background {
+  background-image: url('./components/asset/background.jpg');
+  background-size: cover;
+  background-position: center;
+  background-color: rgba(0, 0, 0, 0.5);
+  /* width: 100%; */
+}
+
+/* styles.css */
+.custom-card {
+  background-color: white;
+  transition: transform 0.3s ease, box-shadow 0.3s ease; /* Smooth transition */
+}
+
+.custom-card:hover {
+  transform: translateY(-10px) scale(1.05); /* Slightly lifts and enlarges the card */
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2); /* Adds a shadow effect */
+}
+.navbar-nav .nav-link.active {
+  background-color: #36454F !important;
+  color: white !important;
+  border-radius: 5px;
+}
+
+.custom-heading-h2 {
+  font-size: 1.5rem; /* Default */
+}
+
+.custom-heading-h1 {
+  font-size: 2rem; /* 32px */
+}
+
+.custom-button {
+  font-size: 1rem; /* Default */
+}
+
+/* Medium devices (tablets, 768px and up) */
+@media (min-width: 768px) {
+  .custom-heading-h2 {
+    font-size: 2rem;
+  }
+  .custom-button {
+    font-size: 1.25rem;
+  }
+  .custom-heading-h1 {
+    font-size: 2.5rem; /* 40px */
+  }
+}
+
+/* Large devices (desktops, 992px and up) */
+@media (min-width: 992px) {
+  .custom-heading-h2 {
+    font-size: 2.5rem;
+  }
+  .custom-button {
+    font-size: 1.5rem;
+  }
+  .custom-heading-h1 {
+    font-size: 3rem; /* 40px */
+  }
+}
+/* Default placeholder size */
+::placeholder {
+  font-size: 14px; /* Default size for small screens */
+}
+
+/* Medium devices (tablets, 768px and up) */
+@media (min-width: 768px) {
+  ::placeholder {
+    font-size: 16px;
+  }
+}
+
+/* Large devices (desktops, 992px and up) */
+@media (min-width: 992px) {
+  ::placeholder {
+    font-size: 18px;
+  }
+}
